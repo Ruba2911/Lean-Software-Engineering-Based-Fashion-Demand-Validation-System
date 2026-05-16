@@ -39,14 +39,17 @@ export function AdminDashboard({
       {/* Header */}
       <div className="bg-[#0A0A0A] border-b border-white/10">
         <div className="max-w-7xl mx-auto px-4 py-6">
-          <div>
-            <h1 className="text-2xl mb-1 text-white">Admin Dashboard</h1>
-            <p className="text-white/60">
-              Lean production control - Approve only validated demand
-            </p>
+          <div className="flex items-center justify-between">
+            <div>
+              <h1 className="text-2xl mb-1 text-white">Admin Dashboard</h1>
+              <p className="text-white/60">
+                Lean production control - Approve only validated demand
+              </p>
+            </div>
           </div>
         </div>
       </div>
+
 
       <div className="max-w-7xl mx-auto px-4 py-6">
         {/* Stats Grid */}
