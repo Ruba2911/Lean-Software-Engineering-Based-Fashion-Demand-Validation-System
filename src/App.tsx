@@ -72,8 +72,14 @@ export default function App() {
   };
 
   const handleConfirmPreOrder = () => {
-    if (!currentUser) return;
+    console.log("handleConfirmPreOrder called");
+    if (!currentUser) {
+      console.log("No current user");
+      return;
+    }
+    console.log("Confirming pre-orders for user:", currentUser.id);
     confirmPreOrders(currentUser.id);
+    alert("Pre-orders confirmed! We'll notify you about status updates");
     success(
       "Pre-orders confirmed! We'll notify you about status updates",
       4000,
